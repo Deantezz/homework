@@ -1,0 +1,5 @@
+﻿  ConsoleApplication14.cpp
+C:\Users\PCSTORE\source\repos\ConsoleApplication14\ConsoleApplication14\ConsoleApplication14.cpp(8,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\PCSTORE\source\repos\ConsoleApplication14\ConsoleApplication14\ConsoleApplication14.cpp(31,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\PCSTORE\source\repos\ConsoleApplication14\ConsoleApplication14\ConsoleApplication14.cpp(92,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  ConsoleApplication14.vcxproj -> C:\Users\PCSTORE\source\repos\ConsoleApplication14\x64\Debug\ConsoleApplication14.exe
