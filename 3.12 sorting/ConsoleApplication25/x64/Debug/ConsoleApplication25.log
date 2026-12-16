@@ -1,3 +1,0 @@
-﻿  ConsoleApplication25.cpp
-C:\Users\PCSTORE\source\repos\ConsoleApplication25\ConsoleApplication25\ConsoleApplication25.cpp(9,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
-  ConsoleApplication25.vcxproj -> C:\Users\PCSTORE\source\repos\ConsoleApplication25\x64\Debug\ConsoleApplication25.exe
